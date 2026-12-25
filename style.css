@@ -1834,6 +1834,9 @@ img {
   display: flex;
   align-items: center;
   justify-content: center;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
   transition: transform 0.5s ease;
 }
 
